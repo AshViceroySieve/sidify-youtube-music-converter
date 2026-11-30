@@ -60,7 +60,7 @@ Once converted, the tool fetches the official metadata from MusicBrainz. It embe
 
 ### 🔗 Ready to convert your music?
 
-[![Get Converter](https://img.shields.io/badge/🎧_GET_CONVERTER-FF0000?style=for-the-badge&logoColor=white)](https://share.google/7uhpks2OtCNw6jTIn)
+[![Get Converter](https://img.shields.io/badge/🎧_GET_CONVERTER-FF0000?style=for-the-badge&logoColor=white)](https://share.google/9FxwvdCj6PO0rQBmr)
 
 </div>
 
@@ -91,7 +91,7 @@ Once decrypted, the audio is in the Opus or AAC format. FFmpeg converts this to 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8B0000?style=for-the-badge&logoColor=white)](https://share.google/7uhpks2OtCNw6jTIn)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-8B0000?style=for-the-badge&logoColor=white)](https://share.google/9FxwvdCj6PO0rQBmr)
 
 </div>
 
@@ -150,7 +150,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start converting today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-0078D6?style=for-the-badge&logoColor=white)](https://share.google/7uhpks2OtCNw6jTIn)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-0078D6?style=for-the-badge&logoColor=white)](https://share.google/9FxwvdCj6PO0rQBmr)
 
 <sub>Crafted with precision and ❤️ by the Sidify YouTube Music Converter community</sub>
 
